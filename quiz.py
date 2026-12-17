@@ -23,6 +23,7 @@ def play():
         if ask(questions[i], answers[i]):
             score = score + 1
     print("You scored", score, "out of", len(questions))
+    print("This is", score / len(questions) * 100, "%")
     if score >= 3:
         print("Well done, you passed!")
     else:
