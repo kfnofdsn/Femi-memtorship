@@ -1,3 +1,5 @@
+name = input("What is your name? ")
+print(f"Hello, {name}! Nice to meet you, let start the quiz.")
 questions = ["How many players are in a football team on the pitch?",
 "How many subtitutions are allowed in a team?",
 "What is the total number of players on the pitch for a football match?",
@@ -25,7 +27,7 @@ def play():
     print("You scored", score, "out of", len(questions))
     print("This is", score / len(questions) * 100, "%")
     if score >= 3:
-        print("Well done, you passed!")
+        print(f"Well done, you passed {name}!")
     else:
         print("You failed, try again.")
 
