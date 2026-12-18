@@ -29,6 +29,6 @@ def play():
     if score >= 3:
         print(f"Well done, you passed {name}!")
     else:
-        print("You failed, try again.")
+        print(f"You failed, try again {name}.")
 
 play()
